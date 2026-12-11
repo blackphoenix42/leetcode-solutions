@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.o
+*.obj
+*.out
+.DS_Store
+.vscode/
+.idea/
+*.user
+.env
+.venv/
+venv/
+node_modules/
